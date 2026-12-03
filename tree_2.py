@@ -90,7 +90,7 @@ def DrawTree(root, positions, visited, current, sequence, title):
         img,
         "Traversal Sequence:",
         (50, 500),
-        cv2.FONT_HERSEY_SIMPLEX,
+        cv2.FONT_HERSHEY_SIMPLEX,
         0.7,
         (0, 0, 0),
         2
